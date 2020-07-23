@@ -1,5 +1,6 @@
 # About docker-engine API and docker-engine SDK
 **Docker-engine API**: A RESTful api working via socket or http requests, which enables remote (or local) container deployment. A typical remote deployment can be glued with webpages requests for its nature. 
+
 **Docker-engine SDK**:  confounded with API in previous research. SDK focuses on local manipulation of containers and switching of docker services.
 
 # Modification on implementation logic over docker deployment and monitoring
